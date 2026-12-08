@@ -1,0 +1,148 @@
+/* Garante que o espaçamento interno (padding) e as bordas não ultrapassem a largura total */
+* {
+    box-sizing: border-box;
+}
+
+/* Tipografia e Fundo Geral */
+body {
+    background-color: #177070;
+    color: #27079b; /* Branco para boa leitura no fundo escuro */
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+/* Cabeçalho e Menu */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite quebrar linha em telas pequenas */
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff; /* Contraste adequado com o fundo */
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #9c3c3c;
+    padding-bottom: 4px;
+}
+
+nav a:hover {
+    color: #F5E6C8;
+}
+
+/* Cartões Centralizados */
+.cartao {
+    background-color: #c7b5ba;
+    color: #1F3A32; /* Texto escuro dentro do cartão */
+    border: 2px solid #9C7A3C;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 720px;
+    margin: 0 auto 25px auto;
+}
+
+/* Imagens */
+.foto-capa, .foto-local {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #9c3c4c;
+    display: block; /* Remove espaço extra abaixo da imagem */
+}
+
+/* Formulário */
+.campo-grupo {
+    margin-bottom: 20px;
+}
+
+.campo-grupo label,
+.campo-acompanhante label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.campo-acompanhante {
+    margin-top: 15px;
+}
+
+fieldset {
+    border: 2px solid #9C7A3C;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1F3A32;
+    padding: 0 8px;
+}
+
+fieldset div {
+    margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    color: #1F3A32;
+    background-color: #FFFFFF;
+    border: 2px solid #1F3A32;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+/* Botões e Links-Botão */
+button, .botao {
+    background-color: #1F3A32;
+    color: #bd13af;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+button:hover, .botao:hover {
+    background-color: #383aaa;
+}
+
+/* Regra de foco (Acessibilidade) */
+a:focus,
+input:focus,
+textarea:focus,
+button:focus,
+.botao:focus {
+    outline: 4px solid #828a11;
+    outline-offset: 3px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
